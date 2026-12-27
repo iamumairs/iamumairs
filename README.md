@@ -10,6 +10,7 @@ I work on formal methods, safety engineering, and autonomous systems, from core 
 - [SafetyOps](https://arxiv.org/abs/2008.04461) (arXiv, 2020)
 - [Rewriting-Based Runtime Verification for Alternation-Free HyperLTL](https://doi.org/10.1007/978-3-662-54580-5_5) (TACAS, 2017)
 - [On the Formalization of Gamma Function in HOL](https://doi.org/10.1007/s10817-014-9311-3) (Journal of Automated Reasoning, 2014)
+- [On the Formalization of z-Transform in HOL](https://doi.org/10.1007/978-3-319-08970-6_31) (ITP, 2014)
 - [Formal Stability Analysis of Optical Resonators](https://doi.org/10.1007/978-3-642-38088-4_25) (NFM, 2013)
 - [Formal Analysis of Fractional Order Systems in HOL](https://ieeexplore.ieee.org/document/6148891) (FMCAD, 2011)
 
