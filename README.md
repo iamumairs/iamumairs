@@ -6,7 +6,7 @@ I work on formal methods, safety engineering, and autonomous systems, from core 
 
 **Selected Research**
 - [The Competence Shadow: Theory and Bounds of AI Assistance in Safety Engineering](https://arxiv.org/abs/2603.25197) (arXiv, 2026)
-- [Lessons from External Review of DeepMind's Scheming Inability Safety Case](https://arxiv.org/abs/2604.21964) (arXiv, 2026)
+- [Lessons from External Review of DeepMind's Scheming Inability Safety Case](https://arxiv.org/abs/2604.21964) (ICML Technical AI Governance Research 2026, **Best Paper Award**)
 - [SafetyOps](https://arxiv.org/abs/2008.04461) (arXiv, 2020)
 - [Rewriting-Based Runtime Verification for Alternation-Free HyperLTL](https://doi.org/10.1007/978-3-662-54580-5_5) (TACAS, 2017)
 - [On the Formalization of Gamma Function in HOL](https://doi.org/10.1007/s10817-014-9311-3) (Journal of Automated Reasoning, 2014)
